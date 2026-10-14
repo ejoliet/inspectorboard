@@ -74,7 +74,7 @@ Installed version string: `f"{epoch}:{version}-{release}"` when epoch is non-zer
 - `scanMode` → ETA in report: agent-based ~30 min (SSM inventory cycle), agentless ~24 h.
 - `lastScannedAt` → mark lifecycle.
 - Instance in `describe_instances` but absent from coverage → unscanned, reason `NOT_IN_COVERAGE`.
-- Platform family: map from coverage `resourceMetadata.ec2.platform` and finding `awsEc2Instance.platform`. Exact strings are README Q3: map by prefix in `remediation/families.py`, unknown → `other`, and add a test for every string seen in fixtures.
+- Platform family: map from coverage `resourceMetadata.ec2.platform` and finding `awsEc2Instance.platform`. Exact strings are RDD Q3: map by prefix in `remediation/families.py`, unknown → `other`, and add a test for every string seen in fixtures.
 
 ## Fixtures
 

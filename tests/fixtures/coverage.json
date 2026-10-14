@@ -1,0 +1,1233 @@
+[
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:38:17-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000001",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000001",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "aws:eks:cluster-name": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000001"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:53:57-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000005",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000004",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "aws:eks:cluster-name": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodeclaim": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000004"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:38:59-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000012",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000008",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-06",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "env": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-06",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "env": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000008"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2025-10-23 18:04:45-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000017",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000009",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-07",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "via": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-07",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "via": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000009"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "EC2_INSTANCE_STOPPED",
+      "statusCode": "INACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2025-07-17 12:22:14-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000018",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000010",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-08",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted",
+          "team": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-08",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted",
+          "team": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000010"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "EC2_INSTANCE_STOPPED",
+      "statusCode": "INACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:27:58-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000019",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000004",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "aws:eks:cluster-name": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodeclaim": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000004"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:28:45-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000020",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000001",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "aws:eks:cluster-name": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodeclaim": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000001"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:35:39-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000023",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000009",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-09",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted",
+          "team": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-09",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted",
+          "team": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000009"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2025-03-18 05:41:35-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000024",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000012",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-10",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-10",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000012"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "EC2_INSTANCE_STOPPED",
+      "statusCode": "INACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:40:03-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000025",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000001",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "aws:eks:cluster-name": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000001"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-06-10 16:55:34.871000-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000026",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000013",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-11",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-11",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000013"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "EC2_INSTANCE_STOPPED",
+      "statusCode": "INACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:31:58.333000-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000027",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000014",
+        "platform": "LINUX",
+        "tags": {
+          "Contact": "redacted",
+          "Name": "host-12",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Contact": "redacted",
+          "Name": "host-12",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000014"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:43:42-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000030",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000015",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-14",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted",
+          "team": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-14",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted",
+          "team": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000015"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-12 10:28:14-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000032",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000013",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-15",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "created_by": "redacted",
+          "created_via": "redacted",
+          "env": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-15",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "created_by": "redacted",
+          "created_via": "redacted",
+          "env": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000013"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "EC2_INSTANCE_STOPPED",
+      "statusCode": "INACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:27:00-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000036",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000014",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-17",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted",
+          "team": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-17",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted",
+          "team": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000014"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:38:39-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000040",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000017",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-18",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-18",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000017"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:53:31-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000042",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000001",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "aws:eks:cluster-name": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000001"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:38:19-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000044",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000006",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "aws:eks:cluster-name": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodeclaim": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000006"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-12 10:29:34-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000045",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000013",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-19",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "created_by": "redacted",
+          "created_via": "redacted",
+          "env": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-19",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "created_by": "redacted",
+          "created_via": "redacted",
+          "env": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000013"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "EC2_INSTANCE_STOPPED",
+      "statusCode": "INACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:40:45-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000047",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000004",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "aws:eks:cluster-name": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodeclaim": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000004"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:35:07-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000050",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000001",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "aws:eks:cluster-name": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodeclaim": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000001"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:50:40-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000053",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000009",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-21",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "env": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-21",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "env": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000009"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:29:30-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000055",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000018",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-22",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "via": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-22",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "via": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000018"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:50:12-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000056",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000019",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-23",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-23",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000019"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:45:40-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000063",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000011",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "aws:eks:cluster-name": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodeclaim": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-01",
+          "aws:ec2:fleet-id": "redacted",
+          "aws:ec2launchtemplate:id": "redacted",
+          "aws:ec2launchtemplate:version": "redacted",
+          "eks:eks-cluster-name": "redacted",
+          "karpenter.k8s.aws/ec2nodeclass": "redacted",
+          "karpenter.sh/nodepool": "redacted",
+          "kubernetes.io/cluster/eks-5-1-dev": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000011"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2025-10-27 13:48:24-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000065",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000009",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-06",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "env": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-06",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "env": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000009"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "EC2_INSTANCE_STOPPED",
+      "statusCode": "INACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-10-13 11:46:30-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000069",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000007",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-26",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted",
+          "team": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-26",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted",
+          "team": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000007"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "SUCCESSFUL",
+      "statusCode": "ACTIVE"
+    },
+    "scanType": "PACKAGE"
+  },
+  {
+    "accountId": "123456789012",
+    "lastScannedAt": "2026-05-20 09:32:05-07:00",
+    "provider": "AWS",
+    "providerAccountId": "123456789012",
+    "providerPartition": "aws",
+    "providerRegion": "us-east-1",
+    "resourceId": "i-00000000000000072",
+    "resourceMetadata": {
+      "ec2": {
+        "amiId": "ami-00000000000000002",
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-27",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted"
+        }
+      },
+      "vmInstance": {
+        "platform": "LINUX",
+        "tags": {
+          "Name": "host-27",
+          "aws:cloudformation:logical-id": "redacted",
+          "aws:cloudformation:stack-id": "redacted",
+          "aws:cloudformation:stack-name": "redacted",
+          "contact": "redacted",
+          "env": "redacted"
+        },
+        "vmImageReference": "ami-00000000000000002"
+      }
+    },
+    "resourceType": "AWS_EC2_INSTANCE",
+    "scanMode": "EC2_SSM_AGENT_BASED",
+    "scanStatus": {
+      "reason": "EC2_INSTANCE_STOPPED",
+      "statusCode": "INACTIVE"
+    },
+    "scanType": "PACKAGE"
+  }
+]

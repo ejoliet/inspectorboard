@@ -1,10 +1,10 @@
 <!-- AGENTS.md — agent guidance for inspectorboard
      Last reviewed: 2026-10-13  Owner: Emmanuel (ejoliet)
-     AIDEV-NOTE: keep ≤ 200 lines; spec lives in README.md, domain detail in .claude/skills/ -->
+     AIDEV-NOTE: keep ≤ 200 lines; spec lives in RDD.md, user docs in README.md, domain detail in .claude/skills/ -->
 
 # inspectorboard
 
-CLI that turns Amazon Inspector EC2 findings (one account, one region) into a self-contained HTML dashboard with fix scripts and rescan tracking. Spec: `README.md`.
+CLI that turns Amazon Inspector EC2 findings (one account, one region) into a self-contained HTML dashboard with fix scripts and rescan tracking. Spec: `RDD.md`. User docs: `README.md`.
 
 ## Project Invariants (DO NOT VIOLATE)
 
@@ -24,32 +24,34 @@ CLI that turns Amazon Inspector EC2 findings (one account, one region) into a se
    Blast: slow `uvx` cold start; the frictionless install is the product.
 8. **Reports and state never land in the repo or cwd.** Write under `$INSPECTORBOARD_HOME` (default `~/.inspectorboard`), mode `0600`. Committed fixtures are scrubbed (account `123456789012`, RFC 5737 IPs, fake instance ids) via `scripts/scrub_fixtures.py` only.
    Blast: account ids, instance ids, and IPs published on GitHub.
-9. **State key = `instanceId|vulnerabilityId|packageName`**, not the finding ARN, until README Q1 is resolved.
+9. **State key = `instanceId|vulnerabilityId|packageName`**, not the finding ARN, until RDD Q1 is resolved.
    Blast: marks lost or applied to the wrong finding after a rescan.
 
 > If an instruction below conflicts with an invariant, the invariant wins.
 
 ## Recently Burned
 
+- **2026-10-13**: generated rescan help suggested `ssm send-command --document-name AWS-GatherSoftwareInventory`, which always fails — it is a Policy document, not a Command document → emit only `start-associations-once` on Inspector's association; there is no per-instance inventory trigger.
+
 <!-- AIDEV-BURN: last 3–5 mistakes. Date each. Prune quarterly. -->
 
-- None yet. Format: `**YYYY-MM-DD**: what went wrong → corrective rule.`
+- **2026-10-13**: condensed `uv run pytest -q` output reported "53 passed" while hiding 6 collection errors → read the pass count against the previous run, and confirm a green suite with `rtk proxy uv run pytest -q`.
 
 ## Workflow
 
-- Follow README "Build order" one phase at a time; confirm a short plan before any change touching more than one file.
+- Follow RDD "Build order" one phase at a time; confirm a short plan before any change touching more than one file.
 - Load the matching skill before working in its area:
   - `.claude/skills/inspector-collector/SKILL.md` — `aws.py`, `collect.py`, fixtures
   - `.claude/skills/remediation-engine/SKILL.md` — `remediation/`, `verify.py`
   - `.claude/skills/viewer-single-file/SKILL.md` — `viewer/`, `render.py`, `demo.py`
 - Done = `uv run pytest -q` and `uv run ruff check .` pass.
 - Do not spend tokens on checks Emmanuel runs himself: no real AWS calls, no browser or visual checks, no `git push`/PRs, no installing heavy deps. End each phase with a **Run these** block of exact commands for him.
-- Changes to CLI flags, `report.json`, or `state.json` → update the matching README section in the same change; bump `schema` on breaking changes.
+- Changes to CLI flags, `report.json`, or `state.json` → update the matching `RDD.md` section (and `README.md` if user-facing) in the same change; bump `schema` on breaking changes.
 - New gotcha found → add a dated line to Recently Burned.
 
 ## Conventions
 
-- Anchors: `AIDEV-NOTE`, `AIDEV-TODO`, `AIDEV-QUESTION` (links to README Open Questions). Preserve them when refactoring.
+- Anchors: `AIDEV-NOTE`, `AIDEV-TODO`, `AIDEV-QUESTION` (links to RDD Open Questions). Preserve them when refactoring.
 - Timestamps: UTC ISO 8601 with `Z`, everywhere (JSON, state, filenames).
 - AWS clients: one `boto3.Session`; clients created from it; `Config(retries={"mode": "adaptive", "max_attempts": 10})`.
 - Generated shell scripts: `#!/usr/bin/env bash`, `set -euo pipefail`, preview before apply.

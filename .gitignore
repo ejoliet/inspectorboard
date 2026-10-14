@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+.pytest_cache/
+.ruff_cache/
+uv.lock
+
+# raw fixture dumps contain real account data; only scrubbed fixtures are committed
+tests/fixtures/raw*/
+tests/fixtures/scrubbed-full/
+
+CLAUDE.local.md
+implementation-notes.md
+.omc/

@@ -1,0 +1,15 @@
+{
+  "account": "123456789012",
+  "generatedAt": "2026-10-13T18:58:05Z",
+  "region": "us-east-1",
+  "status": {
+    "ec2Scanning": "ENABLED",
+    "partial": [],
+    "sampleLimit": null,
+    "severities": [
+      "CRITICAL",
+      "HIGH"
+    ],
+    "suppressedCount": 0
+  }
+}

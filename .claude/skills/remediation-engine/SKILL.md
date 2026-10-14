@@ -97,13 +97,21 @@ Store the matched names; the card tooltip shows them. Old kernel packages left i
 ## Rescan commands (printed, never executed)
 
 ```bash
-# Re-run Inspector's inventory association now (all its targets)
+# Re-run Inspector's inventory association now (all of its targets)
 aws ssm start-associations-once --association-ids <associationId>
-# Or collect inventory for one instance
-aws ssm send-command --document-name AWS-GatherSoftwareInventory --instance-ids i-0abc
+# Watch inventory land, then watch Inspector pick it up
+aws ssm describe-instance-associations-status --instance-id i-0abc
+aws inspector2 list-coverage --filter-criteria '{"resourceId":[{"comparison":"EQUALS","value":"i-0abc"}]}'
 ```
 
-Which one updates `lastScannedAt` faster is README Q2; keep both until settled.
+`AWS-GatherSoftwareInventory` is a **Policy** document: it only runs through a State Manager
+association. `ssm send-command` rejects it with
+`InvalidDocument: Document type provided is not supported. Only type: 'Command' is supported`
+(measured 2026-10-13). Never emit a `send-command` form of it — that settles RDD Q2's
+"per-instance" half: there is no per-instance trigger.
+
+The text is generated in `remediation/script.py:rescan_commands` and stored on each instance as
+`rescanCommands`; the viewer prints that string and never builds AWS commands itself (invariant 5).
 
 ## Golden tests
 

@@ -1,0 +1,1386 @@
+[
+  {
+    "cwes": [],
+    "epssScore": 0.00134,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/00010b5aa067344bbdac3c4f8a04587b",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/d05d99573f81a091547b1778b9a50120f5d6c68a",
+      "https://git.kernel.org/stable/c/10dc959398175736e495f71c771f8641e1ca1907",
+      "https://cert-portal.siemens.com/productcert/html/ssa-082556.html",
+      "https://cert-portal.siemens.com/productcert/html/ssa-019113.html",
+      "https://git.kernel.org/stable/c/85eb83694a91c89d9abe615d717c0053c3efa714",
+      "https://git.kernel.org/stable/c/bdf0bf73006ea8af9327cdb85cfdff4c23a5f966",
+      "https://git.kernel.org/stable/c/27e47500fac23d15b7dc93ff650bc4844d2581bd",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-23113",
+      "https://git.kernel.org/stable/c/2e8ca1078b14142db2ce51cbd18ff9971560046b"
+    ]
+  },
+  {
+    "cwes": [],
+    "epssScore": 0.00434,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/0004cec3dd494ff40a235db156f12c39",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/46640c814f25f096b0b0045ca50e1b7030cd8a30",
+      "https://git.kernel.org/stable/c/1516e31ac458a738be485620579d8f7fb2700fcb",
+      "https://git.kernel.org/stable/c/f00df8500e5a36ba70d336fd34bd2152ea074e5f",
+      "https://git.kernel.org/stable/c/2dc650956e4e163b879b3fb1027f9557abc5c985",
+      "https://git.kernel.org/stable/c/0bf11081ad3753938a2b48723ce6298dbac743a1",
+      "https://git.kernel.org/stable/c/1b7e066eabcc7d6d8f476c34739b45932f2f4c31",
+      "https://git.kernel.org/stable/c/7bad4bda74dc4713f398d3b7624ff05478e3a568",
+      "https://git.kernel.org/stable/c/6733ae71268a27d598cfb3f3339a3c950b9b656d",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-80844",
+      "https://git.kernel.org/stable/c/48b0e36cf54358276ee7aa897034c973097d2bc9"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-843"
+    ],
+    "epssScore": 0.00255,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/0006211927064229894a95042306eec1",
+    "referenceUrls": [
+      "https://cert-portal.siemens.com/productcert/html/ssa-019113.html",
+      "https://git.kernel.org/stable/c/3d5127d998de617b130aae96b138dba22ac6a8a7",
+      "https://git.kernel.org/stable/c/86ab3e55673a7a49a841838776f1ab18d23a67b5",
+      "https://access.redhat.com/errata/RHSA-2026:25121",
+      "https://access.redhat.com/errata/RHSA-2026:25120",
+      "https://access.redhat.com/security/cve/CVE-2026-43038",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-43038",
+      "https://access.redhat.com/errata/RHSA-2026:26535",
+      "https://access.redhat.com/errata/RHSA-2026:55618",
+      "https://access.redhat.com/errata/RHSA-2026:23224",
+      "https://access.redhat.com/errata/RHSA-2026:30848",
+      "https://access.redhat.com/errata/RHSA-2026:55837",
+      "https://cert-portal.siemens.com/productcert/html/ssa-082556.html",
+      "https://git.kernel.org/stable/c/c438ba010171b70bad22fc18b1d5bdc3627476e8",
+      "https://access.redhat.com/errata/RHSA-2026:56225",
+      "https://access.redhat.com/errata/RHSA-2026:56224",
+      "https://git.kernel.org/stable/c/a2edbb6393972a02114b6003953a5cef3104fada",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2464397",
+      "https://git.kernel.org/stable/c/a4437faf135da293d16fcc4cc607316742bd0ebb",
+      "https://git.kernel.org/stable/c/1ceeebd5bd6d855b17a5df625109bfe29129d7cf",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-43038.json",
+      "https://access.redhat.com/errata/RHSA-2026:30129",
+      "https://git.kernel.org/stable/c/0452b6526b2f54b2413b9cb4ff1ea2ac542c99c7",
+      "https://access.redhat.com/errata/RHSA-2026:25533",
+      "https://access.redhat.com/errata/RHSA-2026:23237",
+      "https://access.redhat.com/errata/RHSA-2026:22940",
+      "https://access.redhat.com/errata/RHSA-2026:24343",
+      "https://access.redhat.com/errata/RHSA-2026:22900",
+      "https://git.kernel.org/stable/c/e41953e7d118e2702bcb217879c173d9d1d3cd4e",
+      "https://access.redhat.com/errata/RHSA-2026:55763",
+      "https://access.redhat.com/errata/RHSA-2026:22964",
+      "https://access.redhat.com/errata/RHSA-2026:55762",
+      "https://access.redhat.com/errata/RHSA-2026:55761"
+    ]
+  },
+  {
+    "cwes": [],
+    "epssScore": 0.00125,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/001315eefe80ead726dcc64c7cfcae50",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/293a84fa40b3a1b3471c0545722724bc10973f76",
+      "https://git.kernel.org/stable/c/5e658b9245a52d838ef93729a7bc07de8e19deb7",
+      "https://git.kernel.org/stable/c/2c3cd6da4a14380ef79e34bd9dff7caf46687477",
+      "https://git.kernel.org/stable/c/f8d420949b335a4b51d06ab276beee6b8dfdc909",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-63833",
+      "https://git.kernel.org/stable/c/5b08dccecf825cbf905f348bc6ccb497507e28e2",
+      "https://git.kernel.org/stable/c/e574af95234afc3c725988bbc1fdeb46b9f386a4",
+      "https://git.kernel.org/stable/c/e8852ae29868e449fdb47eebc28f35fb80741a5f"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-787"
+    ],
+    "epssScore": 0.00861,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/0015e6456010ce54f03fb244e544e08d",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/ea3632aefc04205436868541638e26f4a74d5637",
+      "https://git.kernel.org/stable/c/6db8b56eed62baacaf37486e83378a72635c04cc",
+      "https://git.kernel.org/stable/c/e90346a2f1e8917d5760a44a1f61c44e3b36d96b",
+      "https://git.kernel.org/stable/c/fb3c662fafebc5b9d74417ed1de8759f6bb72143",
+      "https://git.kernel.org/stable/c/0591d6509c2ff13f09ea2998434aba0c0472e978",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-43186",
+      "https://git.kernel.org/stable/c/f4d9d4b8fd839719d564651671e24c62c545c23b",
+      "https://git.kernel.org/stable/c/632d233cf2e64a46865ae2c064ae3c9df7c8864f"
+    ]
+  },
+  {
+    "cwes": [],
+    "epssScore": 0.00129,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/001afaa691979e9ed03499ddf6390e55",
+    "referenceUrls": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-64053",
+      "https://git.kernel.org/stable/c/637ad3a56a3b889527d1dacea6fea2a8bd648140",
+      "https://git.kernel.org/stable/c/066be1439593a381b1a29663becfcfe0c92363e7",
+      "https://git.kernel.org/stable/c/0d48654af4d1390c888389206cc13b51b82c30e6",
+      "https://git.kernel.org/stable/c/d18160c9525c63c203656fefd847e94b538cd4a4"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-416"
+    ],
+    "epssScore": 0.00406,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/001b82e4d266e0fe9fa89b01926fbdf8",
+    "referenceUrls": [
+      "https://lists.debian.org/debian-lts-announce/2025/10/msg00008.html",
+      "https://git.kernel.org/stable/c/bf7eff5e3a36c54bbe8aff7fd6dd7c07490b81c5",
+      "https://git.kernel.org/stable/c/764c9f69beabef8bdc651a7746c59f7a340d104f",
+      "https://git.kernel.org/stable/c/3b4a50d733acad6831f6bd9288a76a80f70650ac",
+      "https://git.kernel.org/stable/c/23a707bbcbea468eedb398832eeb7e8e0ceafd21",
+      "https://git.kernel.org/stable/c/6883b680e703c6b2efddb4e7a8d891ce1803d06b",
+      "https://git.kernel.org/stable/c/78381dc8a6b61c9bb9987d37b4d671b99767c4a1",
+      "https://git.kernel.org/stable/c/013dcdf6f03bcedbaf1669e3db71c34a197715b2",
+      "https://lists.debian.org/debian-lts-announce/2025/10/msg00007.html",
+      "https://nvd.nist.gov/vuln/detail/CVE-2025-38211",
+      "https://git.kernel.org/stable/c/fd960b5ddf4faf00da43babdd3acda68842e1f6a"
+    ]
+  },
+  {
+    "cwes": [],
+    "epssScore": 0.00176,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/002bcade583e88211a2589b418679db9",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/036e16ada95389bdc30f41068af04c1d0872fad0",
+      "https://git.kernel.org/stable/c/f4f1db96bfd68b81053693ba53405b6f510ac16c",
+      "https://git.kernel.org/stable/c/d5d7ada4e1296b00d89fe82b2ca850cc7809d6f7",
+      "https://git.kernel.org/stable/c/fcd1e56e7816b31a1050ccc67df722b20f6bb15d",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-74443",
+      "https://git.kernel.org/stable/c/eb20f418933bea53375843b27b4022c1810be63b",
+      "https://git.kernel.org/stable/c/9759da60e38d7b9db44dc92713e4e0391883d221",
+      "https://git.kernel.org/stable/c/a4a37080a5ac777b59306cfcdf854cc05d7604d4",
+      "https://git.kernel.org/stable/c/7e40e6120fb232a10b543ffd994e5c6d8f3a2cc6"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-362"
+    ],
+    "epssScore": 0.00097,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/002d2c07bf254693484845d2874ad25b",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/284c267f013e45d8c89d9fb9373105dc8e6c0947",
+      "https://git.kernel.org/stable/c/6465ff3ce65131c774a312d450abe10f4b9f3875",
+      "https://git.kernel.org/stable/c/65476d31d8056e859c48580f82295ce159196ffe",
+      "https://git.kernel.org/stable/c/b9a280a9a454ed514636351d53fe2a233dc5054b",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-64418"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-367"
+    ],
+    "epssScore": 0.00104,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/00305aceda9ec1d6a4f19afe1adcf5c9",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/0dfe05b938435892875e07771170051346412df9",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-53250",
+      "https://git.kernel.org/stable/c/bfdfd2706d5fb2cd496a1506e680daf979309c8b",
+      "https://git.kernel.org/stable/c/22ba97ea9cc1f63a0d0244fae38057ed452b6ac7",
+      "https://git.kernel.org/stable/c/eb778aed8a9b2381668fcb1247ae4fa011224768"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-787"
+    ],
+    "epssScore": 0.00167,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/00313351f1ed0de8a23a04810c54de5f",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/0fbae1e74493d5a160a70c51aeba035d8266ea7d",
+      "https://git.kernel.org/stable/c/be88a337bf07afb1ee173f1099294d1b7ab3fefe",
+      "https://git.kernel.org/stable/c/9174d28f3f15d8c4962f5980c0be167633880443",
+      "https://git.kernel.org/stable/c/67c53c1978cef3c504237275e39c857e2f6af56e",
+      "https://git.kernel.org/stable/c/78bba9f73942aa7dca47d817d8cec0fb9b443b70",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-31407",
+      "https://git.kernel.org/stable/c/f900e1d77ee0ef87bfb5ab3fe60f0b3d8ad5ba05",
+      "https://git.kernel.org/stable/c/c5e918390002edf0cff80a0e7ce1f86f16a9507c",
+      "https://git.kernel.org/stable/c/e7b5766693477c52424cc6c79dd30a7a9c7db52c"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-416"
+    ],
+    "epssScore": 0.00181,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/003597aa70ceb28451d2c921be19609b",
+    "referenceUrls": [
+      "https://access.redhat.com/errata/RHSA-2026:36532",
+      "https://git.kernel.org/stable/c/2884bf72fb8f03409e423397319205de48adca16",
+      "https://access.redhat.com/errata/RHSA-2026:36531",
+      "https://access.redhat.com/errata/RHSA-2026:36530",
+      "https://access.redhat.com/errata/RHSA-2026:36534",
+      "https://access.redhat.com/errata/RHSA-2026:36533",
+      "https://git.kernel.org/stable/c/00752893f96b344f258c9c6de18b33171ac4872c",
+      "https://access.redhat.com/errata/RHSA-2026:23224",
+      "https://git.kernel.org/stable/c/a0f661918edc79d7a75e468128af8d41e2a1a83a",
+      "https://access.redhat.com/errata/RHSA-2026:22334",
+      "https://access.redhat.com/errata/RHSA-2026:36172",
+      "https://git.kernel.org/stable/c/d4cc7e4c80b1634c7b1497574a2fdb18df6c026c",
+      "https://access.redhat.com/errata/RHSA-2026:21209",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2457829",
+      "https://access.redhat.com/errata/RHSA-2026:35870",
+      "https://access.redhat.com/errata/RHSA-2026:13566",
+      "https://access.redhat.com/security/cve/CVE-2026-31419",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-31419",
+      "https://access.redhat.com/errata/RHSA-2026:27354",
+      "https://access.redhat.com/errata/RHSA-2026:27353",
+      "https://git.kernel.org/stable/c/2de5c8eea0a9db99dae7c36f4b541b74b41d3a04",
+      "https://access.redhat.com/errata/RHSA-2026:25191",
+      "https://access.redhat.com/errata/RHSA-2026:25217",
+      "https://access.redhat.com/errata/RHSA-2026:22940",
+      "https://git.kernel.org/stable/c/f5b94654a4a19891a8108d66ef166de6c028c6cd",
+      "https://access.redhat.com/errata/RHSA-2026:19521",
+      "https://access.redhat.com/errata/RHSA-2026:22900",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-31419.json"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-190"
+    ],
+    "epssScore": 0.00178,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/00393176347f98cc68bb9e321deaea8d",
+    "referenceUrls": [
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2482481",
+      "https://access.redhat.com/security/cve/CVE-2026-44605",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-44605",
+      "https://access.redhat.com/errata/RHSA-2026:33507"
+    ]
+  },
+  {
+    "cwes": [],
+    "epssScore": 0.00173,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/00399042cea0479bf82f001d9d06aaf3",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/51a8de6c50bf947c8f534cd73da4c8f0a13e7bed",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-31694",
+      "https://git.kernel.org/stable/c/474ce83c96a55f2eeb14dee2be375eeadfdacdf5",
+      "https://git.kernel.org/stable/c/7de93abfaae1b2dc94da8a07a36421bd073f1d8f"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-416",
+      "CWE-911"
+    ],
+    "epssScore": 0.00238,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/003b0329138651a0af421dc279c1c9c4",
+    "referenceUrls": [
+      "https://access.redhat.com/security/cve/CVE-2026-52943",
+      "https://cert-portal.siemens.com/productcert/html/ssa-019113.html",
+      "https://git.kernel.org/stable/c/474d6c771d798bca84f0a140b611e36743511e18",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2492137",
+      "https://git.kernel.org/stable/c/98d0912e9f841e5529a5b89a972805f34cb1c69d",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-52943.json",
+      "https://git.kernel.org/stable/c/96a4713ae041cc85e712bac682cd2e644004d6c6",
+      "https://git.kernel.org/stable/c/fd470f0a97b8e9a125f520265d2f3b088ffb5b8a",
+      "https://git.kernel.org/stable/c/2e0e74c59b2761a414d9f48d7bee1e45220b2427",
+      "https://git.kernel.org/stable/c/ceafb893b12f23331dcc5ff9587e643c3a40ee9f",
+      "https://git.kernel.org/stable/c/8dbed691e43a50903658130bde0fcb5abc425b37",
+      "https://git.kernel.org/stable/c/9b40bdc2a3298225dffab8158208a0d8c6300578",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-52943"
+    ]
+  },
+  {
+    "cwes": [],
+    "epssScore": 0.0016,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/003e1b8d75e4ca55f06ffd5e319f9124",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/7b735ef81286007794a227ce2539419479c02a5f",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-31692",
+      "https://git.kernel.org/stable/c/0975b64ffb34560042090a5986c3a02e6c80f36f",
+      "https://git.kernel.org/stable/c/d04cc16d3624218a5458b2b664ae431f1b3b334d"
+    ]
+  },
+  {
+    "cwes": [],
+    "epssScore": 0.00124,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/00418772ededc43af8c1f490bf0ee814",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/4cdb1b3ab96eb1b7eb70bc5c82fede334bd60df2",
+      "https://git.kernel.org/stable/c/037a3c43edfb597665dd34457cd22b14692f2ba3",
+      "https://git.kernel.org/stable/c/06ccef0434e98058ddae7bcebc901f93d22b7653",
+      "https://git.kernel.org/stable/c/a2d5d3ee7b6e3953114726b1521e62123ab5b043",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-64556",
+      "https://git.kernel.org/stable/c/39358e856fb89e62e3c8d7389a2dc4ec33dbe90e"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-835"
+    ],
+    "epssScore": 0.00475,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/0048c4dc60fec530df7e10bd1fc95363",
+    "referenceUrls": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-56852"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-94"
+    ],
+    "epssScore": 0.00417,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/004b130f1c35e34492ce9c08881fb686",
+    "referenceUrls": [
+      "https://github.com/vim/vim/releases/tag/v9.2.0597",
+      "https://github.com/vim/vim/commit/c8c63673bc4253212820626aeeb75999d9a539d2",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2487987",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-52860.json",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-52860",
+      "https://github.com/vim/vim/security/advisories/GHSA-52mc-rq6p-rc7c",
+      "https://github.com/vim/vim/security/advisories/GHSA-65p9-mwwx-7468",
+      "https://access.redhat.com/security/cve/CVE-2026-52860"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-787"
+    ],
+    "epssScore": 0.00263,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/004c2bc0841fc8a67edd7c84d1427a09",
+    "referenceUrls": [
+      "https://access.redhat.com/errata/RHSA-2026:36730",
+      "https://access.redhat.com/errata/RHSA-2026:58981",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-48864",
+      "https://access.redhat.com/errata/RHSA-2026:59831",
+      "https://access.redhat.com/errata/RHSA-2026:73959",
+      "https://access.redhat.com/errata/RHSA-2026:44481",
+      "https://access.redhat.com/security/cve/CVE-2026-48864",
+      "https://access.redhat.com/errata/RHSA-2026:72399",
+      "https://access.redhat.com/errata/RHSA-2026:72476",
+      "https://access.redhat.com/errata/RHSA-2026:73961",
+      "https://access.redhat.com/errata/RHSA-2026:49775",
+      "https://access.redhat.com/errata/RHSA-2026:73962",
+      "https://access.redhat.com/errata/RHSA-2026:72475",
+      "https://access.redhat.com/errata/RHSA-2026:73960",
+      "https://access.redhat.com/errata/RHSA-2026:74674",
+      "https://access.redhat.com/errata/RHSA-2026:74459",
+      "https://access.redhat.com/errata/RHSA-2026:28236",
+      "https://access.redhat.com/errata/RHSA-2026:50223",
+      "https://access.redhat.com/errata/RHSA-2026:74458",
+      "https://access.redhat.com/errata/RHSA-2026:56786",
+      "https://access.redhat.com/errata/RHSA-2026:60019",
+      "https://access.redhat.com/errata/RHSA-2026:72395",
+      "https://access.redhat.com/errata/RHSA-2026:72470",
+      "https://access.redhat.com/errata/RHSA-2026:53371",
+      "https://access.redhat.com/errata/RHSA-2026:72394",
+      "https://access.redhat.com/errata/RHSA-2026:73909",
+      "https://access.redhat.com/errata/RHSA-2026:57402",
+      "https://access.redhat.com/errata/RHSA-2026:39315",
+      "https://access.redhat.com/errata/RHSA-2026:48811",
+      "https://access.redhat.com/errata/RHSA-2026:72502",
+      "https://access.redhat.com/errata/RHSA-2026:21333",
+      "https://access.redhat.com/errata/RHSA-2026:56911",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2460425",
+      "https://access.redhat.com/errata/RHSA-2026:48815",
+      "https://access.redhat.com/errata/RHSA-2026:56853",
+      "https://access.redhat.com/errata/RHSA-2026:74460",
+      "https://access.redhat.com/errata/RHSA-2026:48816",
+      "https://access.redhat.com/errata/RHSA-2026:46836",
+      "https://access.redhat.com/errata/RHSA-2026:48813",
+      "https://access.redhat.com/errata/RHSA-2026:48814",
+      "https://access.redhat.com/errata/RHSA-2026:65839",
+      "https://access.redhat.com/errata/RHSA-2026:74463",
+      "https://access.redhat.com/errata/RHSA-2026:48817",
+      "https://access.redhat.com/errata/RHSA-2026:74462",
+      "https://access.redhat.com/errata/RHSA-2026:48818",
+      "https://access.redhat.com/errata/RHSA-2026:57483",
+      "https://access.redhat.com/errata/RHSA-2026:74461"
+    ]
+  },
+  {
+    "cwes": [],
+    "epssScore": 0.00723,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/004d47495c5a64c7076125e7e5f9b3d5",
+    "referenceUrls": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-72398",
+      "https://git.kernel.org/stable/c/bca3100f550281c2f2418652338bced3b35af0e6",
+      "https://git.kernel.org/stable/c/062bcbf8d1f1051fdeb20b94920031b0e2cb95a2",
+      "https://git.kernel.org/stable/c/414c5447fe6a200613dd46d7fdc8454622076cb1"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-476"
+    ],
+    "epssScore": 0.00155,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/004e2f9e18043b1a418af29ce6231f64",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/542f45486f1ce2d2dde75bd85aca0389ef7046c3",
+      "https://cert-portal.siemens.com/productcert/html/ssa-253495.html",
+      "https://git.kernel.org/stable/c/715d9cda646a8a38ea8b2bb5afb679a7464055e2",
+      "https://git.kernel.org/stable/c/c70df6c17d389cc743f0eb30160e2d6bc6910db8",
+      "https://git.kernel.org/stable/c/90e51e20bcec9bff5b2421ce1bd95704764655f5",
+      "https://git.kernel.org/stable/c/f94c1a114ac209977bdf5ca841b98424295ab1f0",
+      "https://nvd.nist.gov/vuln/detail/CVE-2025-40251"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-269",
+      "CWE-347"
+    ],
+    "epssScore": 0.00057,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/004e7db7d5683df3e039205b7c0d711a",
+    "referenceUrls": [
+      "https://github.com/systemd/systemd/security/advisories/GHSA-jm29-p7hh-vjhv",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-16742"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-1341"
+    ],
+    "epssScore": 0.00194,
+    "evidences": [],
+    "exploitObserved": {
+      "lastSeen": "2026-08-25 17:00:00-07:00"
+    },
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/004eabbb9906f2b3a7a9c14560d22ac3",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/03014551938a0887fa55f18ce49b70158a9c0113",
+      "https://access.redhat.com/security/cve/CVE-2026-43494",
+      "https://git.kernel.org/stable/c/d84ce1786ce40fdd3dd98db47aec5527817e1ef6",
+      "https://git.kernel.org/stable/c/9115669faedccdda100428e2d26fd0aac8c50799",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-43494.json",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-43494",
+      "https://git.kernel.org/stable/c/0bbbff00a15b1df2cac9014d6cf4b6890f473353",
+      "https://github.com/v12-security/pocs/tree/main/pintheft",
+      "https://git.kernel.org/stable/c/c6e51512a784c4a7b86e1a044988696e3b3721fa",
+      "https://git.kernel.org/stable/c/640e37f58f991546a87540d067279c2c1fa9fe51",
+      "https://git.kernel.org/stable/c/290e833d1acb1093bc121fcdc97f5e6161157479",
+      "https://git.kernel.org/stable/c/e174929793195e0cd6a4adb0cad731b39f9019b4",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2480434"
+    ]
+  },
+  {
+    "cwes": [],
+    "epssScore": 0.00512,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/0054e591c1b16b4d9e6ebf46208d572a",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/5f33188457bbcc1b11ca87084037963c516ed3d9",
+      "https://git.kernel.org/stable/c/e16e960d55a40d36bd7c2494cc005e757dc9a1ef",
+      "https://git.kernel.org/stable/c/f3c17ff65f54781cde696e16a6c577615ed735aa",
+      "https://git.kernel.org/stable/c/af602c4d0ee548da18e2409b4b4da1079625a372",
+      "https://git.kernel.org/stable/c/c0fbe31f6b20ade0465130685859faa5c86fda59",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-74744",
+      "https://git.kernel.org/stable/c/5c2ca77212eb38559b0353b8363b7a84f4b019dd"
+    ]
+  },
+  {
+    "cwes": [],
+    "epssScore": 0.00347,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/00593a9f1caf5cda4ed4ccc2a180ff43",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/0026dbb7de8ea76e97d6edf42fc3cc084564e2bf",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-64561",
+      "https://git.kernel.org/stable/c/f3477a6a4164f15287444eda685b5f6405dbd1e5",
+      "https://github.com/V4bel/Zapscape",
+      "https://git.kernel.org/stable/c/65c4f7a1028cf01a93a2762d679c289810ede990",
+      "https://git.kernel.org/stable/c/35e77467610c4a37cb0ff54ee56b85f73b1f5700",
+      "https://git.kernel.org/stable/c/bce0d3c26e2c761a4bf43c8949f333fc7374eb2d",
+      "https://git.kernel.org/stable/c/2abd5287f08319fa35764566b15c6e22cb1068db",
+      "https://git.kernel.org/stable/c/62ef67af1878fa2cd066642f2f59e33ade95f637"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-770",
+      "CWE-771"
+    ],
+    "epssScore": 0.01047,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/01e03aa13b0e269a5fffddf60122ab42",
+    "referenceUrls": [
+      "https://access.redhat.com/errata/RHSA-2026:57189",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-3039",
+      "https://downloads.isc.org/isc/bind9/9.21.22",
+      "https://access.redhat.com/errata/RHSA-2026:23360",
+      "https://access.redhat.com/errata/RHSA-2026:65851",
+      "https://access.redhat.com/security/cve/CVE-2026-3039",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2479767",
+      "https://access.redhat.com/errata/RHSA-2026:60383",
+      "https://access.redhat.com/errata/RHSA-2026:24367",
+      "https://access.redhat.com/errata/RHSA-2026:24368",
+      "https://kb.isc.org/docs/cve-2026-3039",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-3039.json",
+      "https://downloads.isc.org/isc/bind9/9.18.49",
+      "https://downloads.isc.org/isc/bind9/9.20.23",
+      "https://access.redhat.com/errata/RHSA-2026:20334",
+      "https://access.redhat.com/errata/RHSA-2026:24338",
+      "https://access.redhat.com/errata/RHSA-2026:55441",
+      "https://access.redhat.com/errata/RHSA-2026:62549",
+      "https://access.redhat.com/errata/RHSA-2026:24339"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-94"
+    ],
+    "epssScore": 0.00145,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/0224c07542c29b6f5afe26be27459b8f",
+    "referenceUrls": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-57456",
+      "https://github.com/vim/vim/security/advisories/GHSA-ppj8-wqjf-6fp3",
+      "https://github.com/vim/vim/commit/cce141c42740f122dd8486ae04e21c2a81016ba8",
+      "https://github.com/vim/vim/releases/tag/v9.2.0699"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-78"
+    ],
+    "epssScore": 0.00781,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/02813a24332102475031f947ec2134ab",
+    "referenceUrls": [
+      "https://github.com/vim/vim/commit/c78194e41d5a0b05b0ddf383b6679b1503f977fb",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-41411",
+      "https://github.com/vim/vim/security/advisories/GHSA-cwgx-gcj7-6qh8",
+      "https://github.com/vim/vim/releases/tag/v9.2.0357"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-122"
+    ],
+    "epssScore": 0.00277,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/02fa91d2850bee01977321c9b6872bca",
+    "referenceUrls": [
+      "https://access.redhat.com/errata/RHSA-2026:82059",
+      "https://access.redhat.com/errata/RHSA-2026:73859",
+      "https://access.redhat.com/errata/RHSA-2026:81127",
+      "https://access.redhat.com/errata/RHSA-2026:74677",
+      "https://access.redhat.com/errata/RHSA-2026:74674",
+      "https://access.redhat.com/security/cve/CVE-2026-16118",
+      "https://access.redhat.com/errata/RHSA-2026:71403",
+      "https://access.redhat.com/errata/RHSA-2026:74679",
+      "https://access.redhat.com/errata/RHSA-2026:74359",
+      "https://access.redhat.com/errata/RHSA-2026:74678",
+      "https://access.redhat.com/errata/RHSA-2026:82066",
+      "https://access.redhat.com/errata/RHSA-2026:73909",
+      "https://access.redhat.com/errata/RHSA-2026:71405",
+      "https://access.redhat.com/errata/RHSA-2026:71404",
+      "https://access.redhat.com/errata/RHSA-2026:70636",
+      "https://access.redhat.com/errata/RHSA-2026:82061",
+      "https://access.redhat.com/errata/RHSA-2026:74688",
+      "https://gitlab.freedesktop.org/xdg/xdgmime/-/work_items/41",
+      "https://access.redhat.com/errata/RHSA-2026:74687",
+      "https://access.redhat.com/errata/RHSA-2026:75655",
+      "https://access.redhat.com/errata/RHSA-2026:75654",
+      "https://access.redhat.com/errata/RHSA-2026:74685",
+      "https://access.redhat.com/errata/RHSA-2026:72502",
+      "https://access.redhat.com/errata/RHSA-2026:75659",
+      "https://access.redhat.com/errata/RHSA-2026:80756",
+      "https://access.redhat.com/errata/RHSA-2026:75658",
+      "https://access.redhat.com/errata/RHSA-2026:75657",
+      "https://access.redhat.com/errata/RHSA-2026:74361",
+      "https://access.redhat.com/errata/RHSA-2026:74360",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-16118",
+      "https://access.redhat.com/errata/RHSA-2026:74365",
+      "https://access.redhat.com/errata/RHSA-2026:75652",
+      "https://access.redhat.com/errata/RHSA-2026:74364",
+      "https://access.redhat.com/errata/RHSA-2026:74683",
+      "https://access.redhat.com/errata/RHSA-2026:74363",
+      "https://access.redhat.com/errata/RHSA-2026:74362",
+      "https://access.redhat.com/errata/RHSA-2026:74681",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2501732",
+      "https://access.redhat.com/errata/RHSA-2026:64800",
+      "https://access.redhat.com/errata/RHSA-2026:67956",
+      "https://access.redhat.com/errata/RHSA-2026:73959",
+      "https://access.redhat.com/errata/RHSA-2026:72399",
+      "https://access.redhat.com/errata/RHSA-2026:72476",
+      "https://access.redhat.com/errata/RHSA-2026:73961",
+      "https://access.redhat.com/errata/RHSA-2026:73962",
+      "https://access.redhat.com/errata/RHSA-2026:72475",
+      "https://access.redhat.com/errata/RHSA-2026:73960",
+      "https://access.redhat.com/errata/RHSA-2026:74459",
+      "https://access.redhat.com/errata/RHSA-2026:74458",
+      "https://access.redhat.com/errata/RHSA-2026:72395",
+      "https://access.redhat.com/errata/RHSA-2026:74771",
+      "https://access.redhat.com/errata/RHSA-2026:72470",
+      "https://access.redhat.com/errata/RHSA-2026:72394",
+      "https://access.redhat.com/errata/RHSA-2026:74450",
+      "https://access.redhat.com/errata/RHSA-2026:75660",
+      "https://access.redhat.com/errata/RHSA-2026:64799",
+      "https://access.redhat.com/errata/RHSA-2026:73929",
+      "https://access.redhat.com/errata/RHSA-2026:66451",
+      "https://access.redhat.com/errata/RHSA-2026:73930",
+      "https://access.redhat.com/errata/RHSA-2026:74460",
+      "https://access.redhat.com/errata/RHSA-2026:79357",
+      "https://access.redhat.com/errata/RHSA-2026:76042",
+      "https://access.redhat.com/errata/RHSA-2026:74463",
+      "https://access.redhat.com/errata/RHSA-2026:74462",
+      "https://access.redhat.com/errata/RHSA-2026:74461"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-191"
+    ],
+    "epssScore": 0.00545,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/03c1fe43e8bb12ba1a09a0ec4ce6259e",
+    "referenceUrls": [
+      "https://access.redhat.com/errata/RHSA-2026:58981",
+      "https://access.redhat.com/errata/RHSA-2026:73959",
+      "https://gitlab.gnome.org/GNOME/glib/-/issues/3932",
+      "https://access.redhat.com/errata/RHSA-2026:44481",
+      "https://access.redhat.com/errata/RHSA-2026:49512",
+      "https://access.redhat.com/errata/RHSA-2026:72399",
+      "https://access.redhat.com/errata/RHSA-2026:72476",
+      "https://access.redhat.com/errata/RHSA-2026:73961",
+      "https://access.redhat.com/errata/RHSA-2026:73962",
+      "https://access.redhat.com/security/cve/CVE-2026-58016",
+      "https://access.redhat.com/errata/RHSA-2026:72475",
+      "https://access.redhat.com/errata/RHSA-2026:73960",
+      "https://access.redhat.com/errata/RHSA-2026:74674",
+      "https://access.redhat.com/errata/RHSA-2026:42090",
+      "https://access.redhat.com/errata/RHSA-2026:74459",
+      "https://access.redhat.com/errata/RHSA-2026:74458",
+      "https://access.redhat.com/errata/RHSA-2026:51175",
+      "https://access.redhat.com/errata/RHSA-2026:51177",
+      "https://access.redhat.com/errata/RHSA-2026:51176",
+      "https://access.redhat.com/errata/RHSA-2026:72395",
+      "https://access.redhat.com/errata/RHSA-2026:72470",
+      "https://access.redhat.com/errata/RHSA-2026:53371",
+      "https://access.redhat.com/errata/RHSA-2026:72394",
+      "https://access.redhat.com/errata/RHSA-2026:73909",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2492257",
+      "https://access.redhat.com/errata/RHSA-2026:42089",
+      "https://access.redhat.com/errata/RHSA-2026:42063",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-58016",
+      "https://access.redhat.com/errata/RHSA-2026:72502",
+      "https://access.redhat.com/errata/RHSA-2026:74460",
+      "https://access.redhat.com/errata/RHSA-2026:51185",
+      "https://access.redhat.com/errata/RHSA-2026:46836",
+      "https://access.redhat.com/errata/RHSA-2026:51182",
+      "https://access.redhat.com/errata/RHSA-2026:51181",
+      "https://access.redhat.com/errata/RHSA-2026:74463",
+      "https://access.redhat.com/errata/RHSA-2026:51184",
+      "https://access.redhat.com/errata/RHSA-2026:74462",
+      "https://access.redhat.com/errata/RHSA-2026:51183",
+      "https://access.redhat.com/errata/RHSA-2026:74461"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-606",
+      "CWE-770"
+    ],
+    "epssScore": 0.00784,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/04bbf59a75bb0fabba099613ad7dd6e8",
+    "referenceUrls": [
+      "https://access.redhat.com/errata/RHSA-2026:59830",
+      "https://access.redhat.com/errata/RHSA-2026:60023",
+      "https://access.redhat.com/errata/RHSA-2026:33120",
+      "https://access.redhat.com/errata/RHSA-2026:65116",
+      "https://access.redhat.com/errata/RHSA-2026:33123",
+      "https://access.redhat.com/errata/RHSA-2026:36754",
+      "https://access.redhat.com/errata/RHSA-2026:67975",
+      "https://access.redhat.com/errata/RHSA-2026:65117",
+      "https://access.redhat.com/errata/RHSA-2026:66327",
+      "https://access.redhat.com/errata/RHSA-2026:68504",
+      "https://access.redhat.com/errata/RHSA-2026:36797",
+      "https://access.redhat.com/errata/RHSA-2026:42796",
+      "https://access.redhat.com/errata/RHSA-2026:59833",
+      "https://access.redhat.com/errata/RHSA-2026:36319",
+      "https://access.redhat.com/errata/RHSA-2026:67974",
+      "https://access.redhat.com/errata/RHSA-2026:41066",
+      "https://access.redhat.com/errata/RHSA-2026:65153",
+      "https://access.redhat.com/errata/RHSA-2026:43052",
+      "https://access.redhat.com/errata/RHSA-2026:43692",
+      "https://access.redhat.com/errata/RHSA-2026:51112",
+      "https://access.redhat.com/errata/RHSA-2026:49712",
+      "https://access.redhat.com/errata/RHSA-2026:22112",
+      "https://access.redhat.com/errata/RHSA-2026:50300",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-39820",
+      "https://access.redhat.com/errata/RHSA-2026:51033",
+      "https://access.redhat.com/errata/RHSA-2026:54583",
+      "https://access.redhat.com/errata/RHSA-2026:62754",
+      "https://access.redhat.com/errata/RHSA-2026:59467",
+      "https://access.redhat.com/errata/RHSA-2026:57487",
+      "https://access.redhat.com/errata/RHSA-2026:60018",
+      "https://access.redhat.com/errata/RHSA-2026:42644",
+      "https://access.redhat.com/errata/RHSA-2026:57401",
+      "https://access.redhat.com/errata/RHSA-2026:33574",
+      "https://access.redhat.com/errata/RHSA-2026:62753",
+      "https://access.redhat.com/errata/RHSA-2026:57845",
+      "https://access.redhat.com/errata/RHSA-2026:68334",
+      "https://access.redhat.com/errata/RHSA-2026:40262",
+      "https://access.redhat.com/errata/RHSA-2026:57649",
+      "https://access.redhat.com/errata/RHSA-2026:41031",
+      "https://access.redhat.com/errata/RHSA-2026:50336",
+      "https://access.redhat.com/errata/RHSA-2026:22121",
+      "https://access.redhat.com/errata/RHSA-2026:22120",
+      "https://access.redhat.com/errata/RHSA-2026:49702",
+      "https://access.redhat.com/errata/RHSA-2026:54531",
+      "https://access.redhat.com/errata/RHSA-2026:57482",
+      "https://access.redhat.com/security/cve/CVE-2026-39820",
+      "https://access.redhat.com/errata/RHSA-2026:60520",
+      "https://access.redhat.com/errata/RHSA-2026:67517",
+      "https://access.redhat.com/errata/RHSA-2026:33142",
+      "https://access.redhat.com/errata/RHSA-2026:65336",
+      "https://access.redhat.com/errata/RHSA-2026:65534",
+      "https://access.redhat.com/errata/RHSA-2026:68527",
+      "https://access.redhat.com/errata/RHSA-2026:65335",
+      "https://access.redhat.com/errata/RHSA-2026:65895",
+      "https://access.redhat.com/errata/RHSA-2026:23262",
+      "https://access.redhat.com/errata/RHSA-2026:61253",
+      "https://access.redhat.com/errata/RHSA-2026:57914",
+      "https://access.redhat.com/errata/RHSA-2026:62260",
+      "https://access.redhat.com/errata/RHSA-2026:66022",
+      "https://access.redhat.com/errata/RHSA-2026:50319",
+      "https://groups.google.com/g/golang-announce/c/qcCIEXso47M",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-39820.json",
+      "https://access.redhat.com/errata/RHSA-2026:50205",
+      "https://access.redhat.com/errata/RHSA-2026:50843",
+      "https://access.redhat.com/errata/RHSA-2026:23264",
+      "https://access.redhat.com/errata/RHSA-2026:54602",
+      "https://access.redhat.com/errata/RHSA-2026:56789",
+      "https://access.redhat.com/errata/RHSA-2026:47952",
+      "https://access.redhat.com/errata/RHSA-2026:43038",
+      "https://access.redhat.com/errata/RHSA-2026:54883",
+      "https://access.redhat.com/errata/RHSA-2026:54287",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2467820",
+      "https://access.redhat.com/errata/RHSA-2026:54285",
+      "https://access.redhat.com/errata/RHSA-2026:57194",
+      "https://access.redhat.com/errata/RHSA-2026:54286",
+      "https://access.redhat.com/errata/RHSA-2026:54283",
+      "https://access.redhat.com/errata/RHSA-2026:54284",
+      "https://access.redhat.com/errata/RHSA-2026:56340",
+      "https://access.redhat.com/errata/RHSA-2026:34364",
+      "https://access.redhat.com/errata/RHSA-2026:65886",
+      "https://access.redhat.com/errata/RHSA-2026:42146",
+      "https://access.redhat.com/errata/RHSA-2026:63022",
+      "https://access.redhat.com/errata/RHSA-2026:66016",
+      "https://access.redhat.com/errata/RHSA-2026:36625",
+      "https://access.redhat.com/errata/RHSA-2026:54555",
+      "https://access.redhat.com/errata/RHSA-2026:56854",
+      "https://access.redhat.com/errata/RHSA-2026:56852",
+      "https://access.redhat.com/errata/RHSA-2026:41928",
+      "https://access.redhat.com/errata/RHSA-2026:54552",
+      "https://access.redhat.com/errata/RHSA-2026:54274",
+      "https://access.redhat.com/errata/RHSA-2026:33150",
+      "https://access.redhat.com/errata/RHSA-2026:62406",
+      "https://access.redhat.com/errata/RHSA-2026:65838",
+      "https://access.redhat.com/errata/RHSA-2026:62407",
+      "https://access.redhat.com/errata/RHSA-2026:62803"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-193",
+      "CWE-122"
+    ],
+    "epssScore": 0.00548,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/04cd2392c21da9ceba64c9fe897b198c",
+    "referenceUrls": [
+      "https://rt.cpan.org/Ticket/Display.html?id=19860",
+      "https://access.redhat.com/errata/RHSA-2026:8608",
+      "https://access.redhat.com/errata/RHSA-2026:8609",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2448999",
+      "https://access.redhat.com/errata/RHSA-2026:9605",
+      "https://github.com/cpan-authors/XML-Parser/issues/39",
+      "https://access.redhat.com/errata/RHSA-2026:7680",
+      "https://github.com/cpan-authors/XML-Parser/commit/3eb9cc95420fa0c3f76947c4708962546bf27cfd.patch",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2006/cve-2006-10003.json",
+      "https://access.redhat.com/errata/RHSA-2026:7681",
+      "https://access.redhat.com/errata/RHSA-2026:9110",
+      "https://access.redhat.com/security/cve/CVE-2006-10003",
+      "https://access.redhat.com/errata/RHSA-2026:8578",
+      "https://access.redhat.com/errata/RHSA-2026:7679",
+      "https://lists.debian.org/debian-lts-announce/2026/04/msg00002.html",
+      "https://access.redhat.com/errata/RHSA-2026:9258",
+      "https://access.redhat.com/errata/RHSA-2026:8610",
+      "https://access.redhat.com/errata/RHSA-2026:9259",
+      "https://access.redhat.com/errata/RHSA-2026:8577",
+      "https://access.redhat.com/errata/RHSA-2026:9246",
+      "https://nvd.nist.gov/vuln/detail/CVE-2006-10003"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-345",
+      "CWE-829"
+    ],
+    "epssScore": 0.00303,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/0505247db20331c8b242756563d7bb88",
+    "referenceUrls": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-50195",
+      "https://github.com/containerd/containerd/security/advisories/GHSA-cvxm-645q-p574"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-475"
+    ],
+    "epssScore": 0.01129,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/080090ce6e240dee5d1e27066c783690",
+    "referenceUrls": [
+      "https://access.redhat.com/errata/RHSA-2026:58981",
+      "https://access.redhat.com/errata/RHSA-2026:41921",
+      "https://access.redhat.com/errata/RHSA-2026:33125",
+      "https://access.redhat.com/errata/RHSA-2026:59831",
+      "https://access.redhat.com/errata/RHSA-2026:30850",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-42009",
+      "https://www.gnutls.org/security-new.html#GNUTLS-SA-2026-04-29-2",
+      "https://access.redhat.com/errata/RHSA-2026:30849",
+      "https://access.redhat.com/errata/RHSA-2026:74674",
+      "https://access.redhat.com/errata/RHSA-2026:20611",
+      "https://access.redhat.com/errata/RHSA-2026:13274",
+      "https://access.redhat.com/errata/RHSA-2026:20612",
+      "https://access.redhat.com/errata/RHSA-2026:56786",
+      "https://access.redhat.com/errata/RHSA-2026:60019",
+      "https://access.redhat.com/errata/RHSA-2026:26319",
+      "https://access.redhat.com/errata/RHSA-2026:34372",
+      "https://access.redhat.com/errata/RHSA-2026:20613",
+      "https://access.redhat.com/errata/RHSA-2026:36004",
+      "https://access.redhat.com/errata/RHSA-2026:34764",
+      "https://access.redhat.com/errata/RHSA-2026:36006",
+      "https://access.redhat.com/errata/RHSA-2026:40762",
+      "https://access.redhat.com/errata/RHSA-2026:36005",
+      "https://access.redhat.com/errata/RHSA-2026:30004",
+      "https://access.redhat.com/errata/RHSA-2026:32962",
+      "https://access.redhat.com/errata/RHSA-2026:34788",
+      "https://access.redhat.com/errata/RHSA-2026:29794",
+      "https://access.redhat.com/errata/RHSA-2026:29197",
+      "https://access.redhat.com/errata/RHSA-2026:72502",
+      "https://access.redhat.com/errata/RHSA-2026:56911",
+      "https://access.redhat.com/security/cve/CVE-2026-42009",
+      "https://access.redhat.com/errata/RHSA-2026:56853",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2467279",
+      "https://access.redhat.com/errata/RHSA-2026:65839",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-42009.json",
+      "https://access.redhat.com/errata/RHSA-2026:26409",
+      "https://access.redhat.com/errata/RHSA-2026:57483"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-787"
+    ],
+    "epssScore": 0.01121,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/088e192c2a69dbe2d63465a231c3fb01",
+    "referenceUrls": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2022-28734",
+      "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-28734"
+    ]
+  },
+  {
+    "cwes": [],
+    "epssScore": 0.00298,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/0a883c618ccbba34f75418deb979deb3",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/7e9fbd7f96bcde63a7c798fe16b38cedee7a1501",
+      "https://git.kernel.org/stable/c/e6493a4d1ee17595766165fa446d45b7e0c318d0",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-68121",
+      "https://git.kernel.org/stable/c/bed4caecd723693f750e13adbb2c42ca1249a3fd",
+      "https://git.kernel.org/stable/c/e9c238f6fe42fb1b4dba3a578277de32cb487937",
+      "https://git.kernel.org/stable/c/ba3409369c5413cdf0dcbf3a928f76b48e8c3e6a",
+      "https://git.kernel.org/stable/c/6eed5ae7887a93160803d2b81ff88e75eefd4a4c",
+      "https://git.kernel.org/stable/c/6866abf59976d273164a6624234d96a967280223",
+      "https://git.kernel.org/stable/c/7a56e7c9b08e08fd55a1bcada24cf4fe3782b722"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-664"
+    ],
+    "epssScore": 0.01987,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/0ca05c344a63d4f8265e0542229f10e0",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/fbeab9555564a1b98e8582cd106dfe46c4606991",
+      "https://access.redhat.com/errata/RHSA-2026:33486",
+      "https://access.redhat.com/errata/RHSA-2026:19875",
+      "https://access.redhat.com/errata/RHSA-2026:19711",
+      "https://access.redhat.com/errata/RHSA-2026:25044",
+      "https://access.redhat.com/errata/RHSA-2026:23240",
+      "https://access.redhat.com/errata/RHSA-2026:20130",
+      "https://access.redhat.com/errata/RHSA-2026:23245",
+      "https://access.redhat.com/errata/RHSA-2026:20054",
+      "https://access.redhat.com/errata/RHSA-2026:20593",
+      "https://access.redhat.com/errata/RHSA-2026:20051",
+      "https://git.kernel.org/stable/c/179f1852bdedc300e373e807cc102cd81feff196",
+      "https://access.redhat.com/errata/RHSA-2026:23468",
+      "https://access.redhat.com/errata/RHSA-2026:20299",
+      "https://git.kernel.org/stable/c/9bc9d6d6967a2239aa57af2aa53554eddd640d20",
+      "https://git.kernel.org/stable/c/12401fcfb01f53ccc63ab0a3246570fe8f3105ee",
+      "https://git.kernel.org/stable/c/48f6a5356a33dd78e7144ae1faef95ffc990aae0",
+      "https://access.redhat.com/errata/RHSA-2026:23469",
+      "https://access.redhat.com/errata/RHSA-2026:21702",
+      "https://access.redhat.com/errata/RHSA-2026:24814",
+      "https://git.kernel.org/stable/c/989214c66884d70716d83dc1d0bf5e16287bf349",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2480902",
+      "https://access.redhat.com/errata/RHSA-2026:19666",
+      "https://access.redhat.com/security/cve/CVE-2026-43503",
+      "https://access.redhat.com/errata/RHSA-2026:19568",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-43503.json",
+      "https://git.kernel.org/stable/c/fc6eb39c55e97df2f94ad974b8a5bbcd019da2c8",
+      "https://access.redhat.com/errata/RHSA-2026:19569",
+      "https://access.redhat.com/errata/RHSA-2026:23470",
+      "https://access.redhat.com/errata/RHSA-2026:23471",
+      "https://access.redhat.com/errata/RHSA-2026:19705",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-43503",
+      "https://access.redhat.com/errata/RHSA-2026:20087",
+      "https://access.redhat.com/errata/RHSA-2026:19540",
+      "https://access.redhat.com/errata/RHSA-2026:21690",
+      "https://access.redhat.com/errata/RHSA-2026:19521",
+      "https://access.redhat.com/errata/RHSA-2026:19664",
+      "https://access.redhat.com/errata/RHSA-2026:21695",
+      "https://git.kernel.org/stable/c/ff375cc75f9167168db38e0464a482d5fbc8d81d",
+      "https://access.redhat.com/errata/RHSA-2026:23233",
+      "https://access.redhat.com/errata/RHSA-2026:21656",
+      "https://access.redhat.com/errata/RHSA-2026:20129"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-125"
+    ],
+    "epssScore": 0.00167,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/0df7b8e65e435ecd3fa44b7953f61253",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/291bb5d931c6f3cd7227b913302a17be21cf53b0",
+      "https://git.kernel.org/stable/c/6f93694bcbc2c2ab3e01cd8fba2f296faf34e6b9",
+      "https://cert-portal.siemens.com/productcert/html/ssa-032379.html",
+      "https://lists.debian.org/debian-lts-announce/2025/10/msg00007.html",
+      "https://git.kernel.org/stable/c/76a4c6636a69d69409aa253b049b1be717a539c5",
+      "https://lists.debian.org/debian-lts-announce/2025/10/msg00008.html",
+      "https://git.kernel.org/stable/c/1ca69007e52a73bd8b84b988b61b319816ca8b01",
+      "https://git.kernel.org/stable/c/73f7da507d787b489761a0fa280716f84fa32b2f",
+      "https://git.kernel.org/stable/c/94458781aee6045bd3d0ad4b80b02886b9e2219b",
+      "https://nvd.nist.gov/vuln/detail/CVE-2025-38713",
+      "https://git.kernel.org/stable/c/f7534cbfac0a9ffa4fa17cacc6e8b6446dae24ee",
+      "https://git.kernel.org/stable/c/ccf0ad56a779e6704c0b27f555dec847f50c7557",
+      "https://git.kernel.org/stable/c/13604b1d7e7b125fb428cddbec6b8d92baad25d5"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-787"
+    ],
+    "epssScore": 0.00916,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/10b2f80ce8dca6bc42f195685b42a54b",
+    "referenceUrls": [
+      "https://openssl-library.org/news/secadv/20260825.txt",
+      "https://github.com/openssl/openssl/commit/2a3dac874c8057c1f0186849bf1ede1ae7b6b756",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-63072",
+      "https://github.com/openssl/openssl/commit/a0c8ec557d9cac078f032d76cdf684fe743eb382",
+      "https://github.com/openssl/openssl/commit/9ec2f6d2ae2bcad907cf7ee38584855bafe4979a",
+      "https://github.com/openssl/openssl/commit/87784ad619af36b8807c2044b3940006fccc1e42",
+      "https://github.com/openssl/openssl/commit/9530a5fd1aacaeccdced4478ea2340a480613335"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-193"
+    ],
+    "epssScore": 0.00232,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/125c0d53717f1398d8c4bb23db0b7804",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/17df39f455f1289319d4d09e4826aa46852ffd17",
+      "https://git.kernel.org/stable/c/ab0cc5c25552ae0d20eae94b40a93be11b080fc5",
+      "https://git.kernel.org/stable/c/2eeb1085bf7bd5c7ba796ca4119925fa5d336a3f",
+      "https://lists.debian.org/debian-lts-announce/2025/05/msg00030.html",
+      "https://git.kernel.org/stable/c/2883e9e74f73f9265e5f8d1aaaa89034b308e433",
+      "https://git.kernel.org/stable/c/16d9067f00e3a7d1df7c3aa9c20d214923d27e10",
+      "https://git.kernel.org/stable/c/515c34cff899eb5dae6aa7eee01c1295b07d81af",
+      "https://git.kernel.org/stable/c/94824ac9a8aaf2fb3c54b4bdde842db80ffa555d",
+      "https://git.kernel.org/stable/c/35d0aa6db9d93307085871ceab8a729594a98162",
+      "https://git.kernel.org/stable/c/b96bd2c3db26ad0daec5b78c85c098b53900e2e1",
+      "https://nvd.nist.gov/vuln/detail/CVE-2025-23150",
+      "https://lists.debian.org/debian-lts-announce/2025/05/msg00045.html"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-78"
+    ],
+    "epssScore": 0.00145,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/152e6f61e82a93170ef738b023c3c630",
+    "referenceUrls": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-79992",
+      "https://access.redhat.com/errata/RHSA-2026:80507",
+      "https://access.redhat.com/errata/RHSA-2026:80506",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2523665",
+      "https://access.redhat.com/security/cve/CVE-2026-79992"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-862"
+    ],
+    "epssScore": 0.00487,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/15474b62c624c32afe6bf6f3386193c9",
+    "referenceUrls": [
+      "https://groups.google.com/g/golang-announce/c/a082jnz-LvI",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-39833"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-125",
+      "CWE-787",
+      "CWE-129"
+    ],
+    "epssScore": 0.00108,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/18972362f4bb177d0effd44263d92971",
+    "referenceUrls": [
+      "https://github.com/the-tcpdump-group/libpcap/commit/48e8960a7108e9e828f9d7bdc7e97bdab841aec7",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-0799"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-176",
+      "CWE-122"
+    ],
+    "epssScore": 0.00604,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/18fd7a9595adfbfaf9869d43a5b4a6cf",
+    "referenceUrls": [
+      "https://github.com/cpan-authors/XML-Parser/issues/64",
+      "https://nvd.nist.gov/vuln/detail/CVE-2006-10002",
+      "https://github.com/cpan-authors/XML-Parser/commit/56b0509dfc6b559cd7555ea81ee62e3622069255.patch",
+      "https://rt.cpan.org/Ticket/Display.html?id=19859",
+      "https://metacpan.org/release/TODDR/XML-Parser-2.46/changes"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-295"
+    ],
+    "epssScore": 0.00654,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/19195e83513e55312d6697af67ba6179",
+    "referenceUrls": [
+      "https://access.redhat.com/errata/RHSA-2026:36796",
+      "https://access.redhat.com/errata/RHSA-2026:40118",
+      "https://access.redhat.com/errata/RHSA-2026:60520",
+      "https://access.redhat.com/errata/RHSA-2026:36651",
+      "https://access.redhat.com/errata/RHSA-2026:37123",
+      "https://access.redhat.com/errata/RHSA-2026:37387",
+      "https://access.redhat.com/errata/RHSA-2026:61314",
+      "https://access.redhat.com/errata/RHSA-2026:36797",
+      "https://access.redhat.com/errata/RHSA-2026:42796",
+      "https://access.redhat.com/errata/RHSA-2026:41066",
+      "https://access.redhat.com/errata/RHSA-2026:66521",
+      "https://access.redhat.com/errata/RHSA-2026:23262",
+      "https://access.redhat.com/errata/RHSA-2026:41064",
+      "https://access.redhat.com/errata/RHSA-2026:67450",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-42508.json",
+      "https://access.redhat.com/errata/RHSA-2026:66022",
+      "https://access.redhat.com/errata/RHSA-2026:43052",
+      "https://groups.google.com/g/golang-announce/c/a082jnz-LvI",
+      "https://access.redhat.com/errata/RHSA-2026:43692",
+      "https://access.redhat.com/errata/RHSA-2026:46885",
+      "https://access.redhat.com/errata/RHSA-2026:23264",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-42508",
+      "https://access.redhat.com/errata/RHSA-2026:47737",
+      "https://access.redhat.com/errata/RHSA-2026:54400",
+      "https://access.redhat.com/errata/RHSA-2026:47735",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2480688",
+      "https://access.redhat.com/errata/RHSA-2026:51033",
+      "https://access.redhat.com/errata/RHSA-2026:57194",
+      "https://access.redhat.com/errata/RHSA-2026:40945",
+      "https://access.redhat.com/errata/RHSA-2026:59467",
+      "https://access.redhat.com/errata/RHSA-2026:41019",
+      "https://access.redhat.com/errata/RHSA-2026:65126",
+      "https://access.redhat.com/errata/RHSA-2026:41036",
+      "https://access.redhat.com/errata/RHSA-2026:42146",
+      "https://access.redhat.com/errata/RHSA-2026:36648",
+      "https://access.redhat.com/errata/RHSA-2026:40262",
+      "https://access.redhat.com/errata/RHSA-2026:35833",
+      "https://access.redhat.com/errata/RHSA-2026:36808",
+      "https://access.redhat.com/errata/RHSA-2026:41031",
+      "https://access.redhat.com/errata/RHSA-2026:26546",
+      "https://access.redhat.com/security/cve/CVE-2026-42508",
+      "https://access.redhat.com/errata/RHSA-2026:52857",
+      "https://access.redhat.com/errata/RHSA-2026:52910",
+      "https://access.redhat.com/errata/RHSA-2026:26547",
+      "https://access.redhat.com/errata/RHSA-2026:49944",
+      "https://access.redhat.com/errata/RHSA-2026:51288",
+      "https://access.redhat.com/errata/RHSA-2026:37072"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-125",
+      "CWE-190"
+    ],
+    "epssScore": 0.00805,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/19ee472aeb88f0108606b4210f2f2567",
+    "referenceUrls": [
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2469054",
+      "https://access.redhat.com/errata/RHSA-2026:26410",
+      "https://github.com/RsyncProject/rsync/security/advisories/GHSA-g37v-g3gj-pmwq",
+      "https://access.redhat.com/errata/RHSA-2026:26332",
+      "https://access.redhat.com/security/cve/CVE-2026-43618",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-43618",
+      "https://github.com/RsyncProject/rsync/releases/tag/v3.4.3",
+      "https://access.redhat.com/errata/RHSA-2026:29197",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-43618.json",
+      "https://access.redhat.com/errata/RHSA-2026:26408"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-59"
+    ],
+    "epssScore": 0.00153,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/1a5cccdf14e3bbcb1afc738247223986",
+    "referenceUrls": [
+      "https://access.redhat.com/errata/RHSA-2026:42736",
+      "https://access.redhat.com/errata/RHSA-2026:58981",
+      "https://access.redhat.com/errata/RHSA-2026:34351",
+      "https://access.redhat.com/errata/RHSA-2026:67144",
+      "https://access.redhat.com/errata/RHSA-2026:67142",
+      "https://access.redhat.com/errata/RHSA-2026:44481",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2490277",
+      "https://access.redhat.com/errata/RHSA-2026:67140",
+      "https://cgit.git.savannah.nongnu.org/cgit/acl.git/commit/?id=24a227d0ab8576612194f8a56c2314389adc74a5",
+      "https://access.redhat.com/errata/RHSA-2026:50205",
+      "https://access.redhat.com/errata/RHSA-2026:54769",
+      "https://cgit.git.savannah.nongnu.org/cgit/acl.git/commit/?id=3589787cd589b34bdd9265936e17190b6d3f17d1",
+      "https://access.redhat.com/errata/RHSA-2026:43420",
+      "https://access.redhat.com/security/cve/CVE-2026-54369",
+      "https://access.redhat.com/errata/RHSA-2026:46836",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-54369",
+      "https://access.redhat.com/errata/RHSA-2026:64805",
+      "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-54369.json",
+      "https://access.redhat.com/errata/RHSA-2026:42739",
+      "https://access.redhat.com/errata/RHSA-2026:53371"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-416"
+    ],
+    "epssScore": 0.00227,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/1b33d25b6b64b6b7eecdc41f5c65e3c2",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/ca76bb226bf47ff04c782cacbd299f12ddee1ec1",
+      "https://git.kernel.org/stable/c/f51ff43c4c5a6c8e72d0aca89e4d5e688938412f",
+      "https://git.kernel.org/stable/c/1098bb8d52419d262a3358d099a1598a920b730f",
+      "https://lists.debian.org/debian-lts-announce/2025/05/msg00030.html",
+      "https://git.kernel.org/stable/c/4d042811c72f71be7c14726db2c72b67025a7cb5",
+      "https://git.kernel.org/stable/c/19296737024cd220a1d6590bf4c092bca8c99497",
+      "https://lists.debian.org/debian-lts-announce/2025/03/msg00028.html",
+      "https://nvd.nist.gov/vuln/detail/CVE-2025-21722",
+      "https://git.kernel.org/stable/c/557ccf5e49f1fb848a29698585bcab2e50a597ef",
+      "https://git.kernel.org/stable/c/7d0544bacc11d6aa26ecd7debf9353193c7a3328"
+    ]
+  },
+  {
+    "cwes": [],
+    "epssScore": 0.00357,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/1fce4d6581d425487751d89e02c51637",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/010eee265d6bd8769b6a523d2a0693d9b3f5df43",
+      "https://git.kernel.org/stable/c/e098d9cc8859614a7f7baebc96e32a5a16b18ed2",
+      "https://git.kernel.org/stable/c/0ada54ea63e48b9c1608e917ccb7dfadbe86db28",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-81000",
+      "https://git.kernel.org/stable/c/18ef24cdb2eba32e38f1d27f2d02b7b4212e8f76",
+      "https://git.kernel.org/stable/c/447c9303942c439a117d9b76ce6d6e2116b38ee7",
+      "https://git.kernel.org/stable/c/708e87937de93f445225c134a2e20519f9b4ce60",
+      "https://git.kernel.org/stable/c/379d85c7f25f3e05a428225e6b8a65613c6e9b9d",
+      "https://git.kernel.org/stable/c/ad715e713610d2d5473c3a6498c825ccecf26491"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-476"
+    ],
+    "epssScore": 0.00176,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/22da22cc415d98de65771d0818592640",
+    "referenceUrls": [
+      "https://cert-portal.siemens.com/productcert/html/ssa-032379.html",
+      "https://git.kernel.org/stable/c/f53af99f441ee79599d8df6113a7144d74cf9153",
+      "https://git.kernel.org/stable/c/9ea6d961566c7d762ed0204b06db05756fdda3b6",
+      "https://git.kernel.org/stable/c/a33d42b7fc24fe03f239fbb0880dd5b4b4b97c19",
+      "https://lists.debian.org/debian-lts-announce/2025/10/msg00007.html",
+      "https://git.kernel.org/stable/c/3ea3a256ed81f95ab0f3281a0e234b01a9cae605",
+      "https://nvd.nist.gov/vuln/detail/CVE-2025-38700",
+      "https://lists.debian.org/debian-lts-announce/2025/10/msg00008.html",
+      "https://git.kernel.org/stable/c/2b242ea14386a510010eabfbfc3ce81a101f3802",
+      "https://git.kernel.org/stable/c/35782c32528d82aa21f84cb5ceb2abd3526a8159",
+      "https://git.kernel.org/stable/c/a145c269dc5380c063a20a0db7e6df2995962e9d",
+      "https://git.kernel.org/stable/c/fd5aad080edb501ab5c84b7623d612d0e3033403",
+      "https://git.kernel.org/stable/c/66a373f50b4249d57f5a88c7be9676f9d5884865"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-229"
+    ],
+    "epssScore": 0.00102,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/25e6acb490416cb5d52ee11cbab7ad2a",
+    "referenceUrls": [
+      "https://intel.com/content/www/us/en/security-center/advisory/intel-sa-01428.html",
+      "https://nvd.nist.gov/vuln/detail/CVE-2025-35973"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-203"
+    ],
+    "epssScore": 0.00432,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/276f94af103c538e0eab5881b46bf664",
+    "referenceUrls": [
+      "https://git.kernel.org/stable/c/3ddd55cf19ed6cc62def5e3af10c2a9df1b861c3",
+      "https://lists.debian.org/debian-lts-announce/2025/10/msg00008.html",
+      "https://git.kernel.org/stable/c/b3967c493799e63f648e9c7b6cb063aa2aed04e7",
+      "https://git.kernel.org/stable/c/86b6d34717fe0570afce07ee79b8eeb40341f831",
+      "https://git.kernel.org/stable/c/f7878d47560d61e3f370aca3cebb8f42a55b990a",
+      "https://nvd.nist.gov/vuln/detail/CVE-2025-39702",
+      "https://git.kernel.org/stable/c/a458b2902115b26a25d67393b12ddd57d1216aaa",
+      "https://git.kernel.org/stable/c/3b348c9c8d2ca2c67559ffd0e258ae7e1107d4f0",
+      "https://cert-portal.siemens.com/productcert/html/ssa-032379.html",
+      "https://git.kernel.org/stable/c/ff55a452d56490047f5233cc48c5d933f8586884"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-787"
+    ],
+    "epssScore": 0.01043,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/5036c88ecf81fe273dcfa4390c52c163",
+    "referenceUrls": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2022-3775",
+      "https://security.gentoo.org/glsa/202311-14",
+      "https://access.redhat.com/security/cve/cve-2022-3775"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-191"
+    ],
+    "epssScore": 0.01273,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/89876c9f7069885b36d47fbda4c9e2d7",
+    "referenceUrls": [
+      "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-28733",
+      "https://nvd.nist.gov/vuln/detail/CVE-2022-28733"
+    ]
+  },
+  {
+    "cwes": [
+      "CWE-787"
+    ],
+    "epssScore": 0.00458,
+    "evidences": [],
+    "exploitObserved": {},
+    "findingArn": "arn:aws:inspector2:us-east-1:123456789012:finding/bc5a7ff7d05df3d982dde4f3a6ff1787",
+    "referenceUrls": [
+      "https://security.gentoo.org/glsa/202209-12",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=1991687",
+      "https://nvd.nist.gov/vuln/detail/CVE-2021-3697"
+    ]
+  }
+]
